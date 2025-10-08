@@ -1,1 +1,4 @@
 langchain-community
+langchain-huggingface
+sentence-transformers
+pinecone-text
